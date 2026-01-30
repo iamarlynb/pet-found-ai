@@ -1,0 +1,8 @@
+{
+  "name": "PetFound AI",
+  "description": "A smart lost and found pet community where AI helps match missing pets with found reports based on visual features.",
+  "requestFramePermissions": [
+    "camera",
+    "geolocation"
+  ]
+}
